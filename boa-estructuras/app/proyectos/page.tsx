@@ -13,6 +13,15 @@ export const metadata: Metadata = {
 
 const proyectos = [
   {
+    nombre: "Polideportivo Castellar-Oliveral",
+    ubicacion: "Castellar-Oliveral, Valencia",
+    tipo: "Fabricación e instalación de cerramientos deportivos",
+    descripcion:
+      "Fabricación e instalación de vallado metálico a medida para pistas deportivas, compuesto por bastidores de acero y malla electrosoldada con acabado en color negro.",
+    imagen: "/fotos/proyectos/polideportivo-castellar-oliveral/dos.jpeg",
+    enlace: "/proyectos/polideportivo-castellar-oliveral",
+  },
+  {
     nombre: "CEIP Montserrat",
     ubicacion: "Montserrat, Valencia",
     tipo: "Equipamiento infantil",
