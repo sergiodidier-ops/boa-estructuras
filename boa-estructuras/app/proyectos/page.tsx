@@ -13,6 +13,15 @@ export const metadata: Metadata = {
 
 const proyectos = [
   {
+    nombre: "Casa Robinia",
+    ubicacion: "Proyecto de equipamiento infantil",
+    tipo: "Parques infantiles de madera de robinia",
+    descripcion:
+      "Proyecto de equipamiento infantil con casa de madera de robinia, diseñada para fomentar el juego, la imaginación y la diversión.",
+    imagen: "/fotos/proyectos/casa-robinia/uno.jpeg",
+    enlace: "/proyectos/casa-robinia",
+  },
+  {
     nombre: "Polideportivo Castellar-Oliveral",
     ubicacion: "Castellar-Oliveral, Valencia",
     tipo: "Fabricación e instalación de cerramientos deportivos",
