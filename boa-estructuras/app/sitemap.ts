@@ -9,11 +9,35 @@ const baseUrl = "https://www.boaestructuras.es";
 
 const principales = [
   "",
+  "/carpinteria-metalica",
+  "/casas-modulares",
   "/parques-infantiles",
   "/cerramientos",
   "/deporte",
   "/mobiliario",
   "/proyectos",
+];
+
+// ==========================================
+// CARPINTERIA METALICA
+// ==========================================
+
+const carpinteriaMetalica = [
+  "/carpinteria-metalica/rejas",
+  "/carpinteria-metalica/puertas",
+  "/carpinteria-metalica/escaleras",
+  "/carpinteria-metalica/estructuras",
+];
+
+// ==========================================
+// PROYECTOS REALIZADOS
+// ==========================================
+
+const proyectos = [
+  "/proyectos/polideportivo-castellar-oliveral",
+  "/proyectos/ies-la-mar-javea",
+  "/proyectos/ceip-montserrat",
+  "/proyectos/casa-robinia",
 ];
 
 // ==========================================
@@ -150,7 +174,7 @@ const columpios = [
 ];
 
 // ==========================================
-// MUELLES - 32 MODELOS
+// MUELLES - 33 MODELOS
 // ==========================================
 
 const muelles = [
@@ -186,16 +210,15 @@ const muelles = [
   "mod-floret",
   "mod-ghost",
   "mod-delfin",
+  "mod-sandi",
 ];
 
 // ==========================================
-// CERRAMIENTOS DEPORTIVOS - 3 MODELOS
+// CERRAMIENTOS DEPORTIVOS
 // ==========================================
 
 const cerramientosDeportivos = [
   "boa128",
-  "boa129",
-  "boa130",
 ];
 
 // ==========================================
@@ -266,74 +289,88 @@ const workout = [
 // ==========================================
 
 const rutasProductos = [
+
   // Parques infantiles metálicos
+
   ...metal.map(
     (id) => `/parques-infantiles/metal/${id}`
   ),
 
   // Parques infantiles de madera
+
   ...madera.map(
     (id) => `/parques-infantiles/madera/${id}`
   ),
 
   // Parques infantiles de robinia
+
   ...robinia.map(
     (id) => `/parques-infantiles/robinia/${id}`
   ),
 
   // Jugar es crecer
+
   ...jugarEsCrecer.map(
     (id) => `/parques-infantiles/jugar-es-crecer/${id}`
   ),
 
   // Columpios
+
   ...columpios.map(
     (id) =>
       `/parques-infantiles/independiente/columpios/${id}`
   ),
 
   // Muelles
+
   ...muelles.map(
     (id) =>
       `/parques-infantiles/independiente/muelles/${id}`
   ),
 
   // Cerramientos deportivos
+
   ...cerramientosDeportivos.map(
     (id) => `/cerramientos/deportivos/${id}`
   ),
 
   // Vallados metálicos
+
   ...vallados.map(
     (id) => `/cerramientos/vallados/${id}`
   ),
 
   // Barandillas metálicas
+
   ...barandillas.map(
     (id) => `/cerramientos/barandillas/${id}`
   ),
 
   // Mobiliario urbano
+
   ...mobiliario.map(
     (id) => `/mobiliario/${id}`
   ),
 
   // Pistas deportivas
+
   ...pistasDeportivas.map(
     (id) => `/deporte/pistas-deportivas/${id}`
   ),
 
   // Workout y calistenia
+
   ...workout.map(
     (id) => `/deporte/workout/${id}`
   ),
 ];
 
 // ==========================================
-// SITEMAP COMPLETO
+// SITEMAP COMPLETO BOA ESTRUCTURAS
 // ==========================================
 
 export default function sitemap(): MetadataRoute.Sitemap {
+
   const categorias = [
     ...categoriasParques,
     ...categoriasCerramientos,
@@ -342,23 +379,32 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const rutas = [
     ...principales,
+    ...carpinteriaMetalica,
     ...categorias,
+    ...proyectos,
     ...rutasProductos,
   ];
 
-  // Evita que una misma URL aparezca dos veces
+  // Evitar URLs duplicadas
+
   const rutasUnicas = [...new Set(rutas)];
 
   return rutasUnicas.map((ruta) => ({
-    url: `${baseUrl}${ruta}`,
+    url: `${baseUrl}${encodeURI(ruta)}`,
+
     changeFrequency: "monthly",
+
     priority:
       ruta === ""
         ? 1
         : principales.includes(ruta)
           ? 0.9
-          : categorias.includes(ruta)
-            ? 0.8
-            : 0.7,
+          : carpinteriaMetalica.includes(ruta)
+            ? 0.9
+            : categorias.includes(ruta)
+              ? 0.8
+              : proyectos.includes(ruta)
+                ? 0.8
+                : 0.7,
   }));
 }
