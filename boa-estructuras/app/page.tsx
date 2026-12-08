@@ -32,7 +32,7 @@ const services = [
 const projects = [
   {
     name: 'Parque infantil de Jumilla',
-    img: '/fotos/proyectos/jumilla/portada.webp',
+    img: '/fotos/proyectos/jumilla/portada.jpeg',
     href: '/proyectos/jumilla',
   },
   {
