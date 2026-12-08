@@ -18,7 +18,7 @@ const proyectos = [
     tipo: "Parques infantiles de madera de robinia",
     descripcion:
       "Proyecto de equipamiento infantil con casa de madera de robinia, diseñada para fomentar el juego, la imaginación y la diversión.",
-    imagen: "/fotos/proyectos/casa-robinia/uno.jpeg",
+    imagen: "/fotos/proyectos/casa-robinia/torre-a.jpeg",
     enlace: "/proyectos/casa-robinia",
   },
   {
