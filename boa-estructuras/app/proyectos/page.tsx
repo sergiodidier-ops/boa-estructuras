@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -12,6 +11,15 @@ export const metadata: Metadata = {
 };
 
 const proyectos = [
+  {
+    nombre: "Parque infantil de Jumilla",
+    ubicacion: "Jumilla, Murcia",
+    tipo: "Equipamiento infantil",
+    descripcion:
+      "Parque infantil con castillo de juego, torres, pasarelas, toboganes, columpio nido y tirolina.",
+    imagen: "/fotos/proyectos/jumilla/portada.jpeg",
+    enlace: "/proyectos/jumilla",
+  },
   {
     nombre: "Casa Robinia",
     ubicacion: "Proyecto de equipamiento infantil",
@@ -54,7 +62,6 @@ export default function ProyectosPage() {
   return (
     <main className="min-h-screen bg-white px-6 py-16">
       <div className="max-w-7xl mx-auto">
-
         {/* CABECERA */}
 
         <header className="text-center mb-14">
@@ -174,7 +181,6 @@ export default function ProyectosPage() {
             Solicitar presupuesto
           </a>
         </section>
-
       </div>
     </main>
   );
