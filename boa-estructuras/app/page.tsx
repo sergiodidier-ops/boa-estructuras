@@ -23,7 +23,7 @@ const projects = [
   { name: 'Polideportivo Castellar-Oliveral', img: '/fotos/proyectos/polideportivo-castellar-oliveral/dos.jpeg', href: '/proyectos/polideportivo-castellar-oliveral' },
   { name: 'IES La Mar – Jávea', img: '/fotos/proyectos/ies-la-mar-javea/IMG_7870.jpeg', href: '/proyectos/ies-la-mar-javea' },
   { name: 'CEIP Montserrat', img: '/fotos/proyectos/ceip-Montserrat/balancin.JPG', href: '/proyectos/ceip-montserrat' },
-  { name: 'Casa Robinia', img: '/fotos/proyectos/casa-robinia/uno.jpeg', href: '/proyectos/casa-robinia' },
+  { name: 'Casa Robinia', img: '/fotos/proyectos/casa-robinia/torre-a.jpeg', href: '/proyectos/casa-robinia' },
 ];
 function ServiceIcon({ kind }: { kind: string }) {
   const shapes: Record<string, React.ReactNode> = {
